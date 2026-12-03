@@ -1,6 +1,6 @@
 {
   "name": "@squareetlabs/capacitor-android-edge-to-edge",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "description": "Capacitor 6 and 7 plugin to support edge-to-edge display on Android using WindowCompat.enableEdgeToEdge()",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
@@ -54,16 +54,16 @@
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
-    "@capacitor/android": "^6.0.0 || ^7.0.0",
-    "@capacitor/cli": "^6.0.0 || ^7.0.0",
-    "@capacitor/core": "^6.0.0 || ^7.0.0",
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/cli": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
     "prettier": "^2.8.0",
     "rimraf": "^3.0.0",
     "rollup": "^2.79.0",
     "typescript": "^4.9.0"
   },
   "peerDependencies": {
-    "@capacitor/core": ">=6.0.0 <8.0.0"
+    "@capacitor/core": ">=6.0.0 <10.0.0"
   },
   "capacitor": {
     "android": {
